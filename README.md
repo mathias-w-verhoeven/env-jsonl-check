@@ -1,0 +1,1 @@
+Validates env template schemas streamed as JSON lines, deduplicates adjacent duplicate keys, and emits a single compact JSON report.
